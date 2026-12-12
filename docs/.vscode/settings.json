@@ -1,0 +1,6 @@
+{
+    "esbonio.sphinx.confDir": "${workspaceFolder}",
+    "esbonio.sphinx.buildDir": "${workspaceFolder}/_build",
+    "esbonio.sphinx.srcDir": "${workspaceFolder}",
+    "makefile.configureOnOpen": false
+}

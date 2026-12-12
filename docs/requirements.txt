@@ -1,0 +1,3 @@
+sphinx
+sphinx-conestack-theme
+sphinxcontrib-httpdomain
