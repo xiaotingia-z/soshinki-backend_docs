@@ -4,8 +4,8 @@
 soshinki-backend documentation
 ================================
 
-| 本ドキュメントは、騒音・振動・気象計測システム (「ソウシンキ」) のサーバーバックエンド soshinki-backend について記載します。
-| This is the documentation of soshinki-backend, the server backend of the noise, vibration and weather measurement system (Soshinki).
+| 本ドキュメントは、騒音・振動・気象計測システム (「ソウシンキ」) のサーバーバックエンド `soshinki-backend <https://github.com/questar-ac/soshinki-backend>`_ について記載します。
+| This is the documentation of `soshinki-backend <https://github.com/questar-ac/soshinki-backend>`_, the server backend of the noise, vibration and weather measurement system (Soshinki).
 
 | フロントエンドを開発する方は、まず :ref:`Overview <chapter-overview>` と :ref:`Server and Authentication <chapter-access>` をお読みください。リアルタイムデータは :ref:`WebSocket <chapter-websocket>`、蓄積・集計データは :ref:`REST API <chapter-httpapi>` で取得します。
 | If you develop a frontend, start with :ref:`Overview <chapter-overview>` and :ref:`Server and Authentication <chapter-access>`. Get realtime data from the :ref:`WebSocket <chapter-websocket>`, and stored and aggregated data from the :ref:`REST API <chapter-httpapi>`.

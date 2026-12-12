@@ -9,8 +9,8 @@ Server Setup
 
 .. note::
 
-    | soshinki-backend のソースコードは非公開の Git リポジトリにあります。利用には、``questar-net.dev`` の管理者からリポジトリへのアクセス権を受けてください。
-    | The source code of soshinki-backend is in a private Git repository. To use it, get access to the repository from the administrator of ``questar-net.dev``.
+    | `soshinki-backend <https://github.com/questar-ac/soshinki-backend>`_ のソースコードは非公開の Git リポジトリにあります。利用には、``questar-net.dev`` の管理者からリポジトリへのアクセス権を受けてください。
+    | The source code of `soshinki-backend <https://github.com/questar-ac/soshinki-backend>`_ is in a private Git repository. To use it, get access to the repository from the administrator of ``questar-net.dev``.
 
 .. _section-serversetup-local:
 
@@ -29,7 +29,7 @@ Local Test Server
 
 .. code-block:: bash
 
-    git clone <soshinki-backend repository URL>
+    git clone https://github.com/questar-ac/soshinki-backend.git
     cd soshinki-backend
     cp .env.example .env      # set API_KEY and WS_API_KEY
     docker compose up -d --build
@@ -147,5 +147,5 @@ Production Server
 - | API キー、MQTT のパスワード、Web フロントエンドのパスワードはサーバーの ``.env`` などに設定します。値は ``questar-net.dev`` の管理者が管理しています。
   | The API keys, the MQTT passwords and the web frontend passwords are set in ``.env`` and other files on the server. Their values are managed by the administrator of ``questar-net.dev``.
 
-| 本番サーバーの構築・更新手順は、soshinki-backend リポジトリの ``README.md`` を参照してください。
-| For how to build and update the production server, see ``README.md`` in the soshinki-backend repository.
+| 本番サーバーの構築・更新手順は、`soshinki-backend リポジトリの README.md <https://github.com/questar-ac/soshinki-backend/blob/main/README.md>`_ を参照してください。
+| For how to build and update the production server, see `README.md in the soshinki-backend repository <https://github.com/questar-ac/soshinki-backend/blob/main/README.md>`_.
